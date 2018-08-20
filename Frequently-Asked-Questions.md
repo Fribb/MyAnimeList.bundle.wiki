@@ -1,7 +1,15 @@
 **If you can't find a solution here then go to the [thread in the official plex forums](https://forums.plex.tv/discussion/105054/release-myanimelist-net-metadata-agent/)**
 
 ## Questions:
-
+* The Agent doesn't show up in the Metadata Agent List in the Server Settings!
+* It still doesn't show up!
+* Why do I have not the same number of Anime in my library as I have on my filesystem?
+* Why won't I get metadata even if I have search results?
+* Why would MyAnimeList block the Agent?
+* Some MyAnimeList Episodes have a summary, why is it not added to the metadata of the Episode in Plex?
+* There are wrong images in my library, images that don't belong to the Anime
+* Now I still have the wrong images in my library
+* My Library has no/wrong matches
 
 #### Q: The Agent doesn't show up in the Metadata Agent List in the Server Settings!
 **A:** Restart the Server
@@ -18,7 +26,7 @@
 #### Q: Why won't I get metadata even if I have search results?
 **A:** If your naming convention is correct and you get search results but your metadata is not updated then this could be that MyAnimeList is blocking the Agent.
 
-#### Q: Why Would MyAnimeList block the Agent?
+#### Q: Why would MyAnimeList block the Agent?
 **A:** Short Answer: Because there are too many requests with the same API Key.
 
 Longer Answer: To get a response from MyAnimeList.net the Atarashii API requires an API Key. If there are many requests with the same Origin (which is the IP usually to prevent spamming the servers) which is, in this case, the same API Key it will block further requests for a specific amount of time.
