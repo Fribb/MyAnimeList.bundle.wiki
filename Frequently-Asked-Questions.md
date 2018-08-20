@@ -1,5 +1,7 @@
 ****If you can't find a solution here then go to the [thread in the official plex forums](https://forums.plex.tv/discussion/105054/release-myanimelist-net-metadata-agent/p1)****
 
+##  General
+
 [Q: "The Agent doesn't show up in the Metadata Agent List in the Server Settings!"](q1)
 
 A: Restart the Server
