@@ -1,0 +1,1 @@
+If you can't find a solution here then go to the [thread in the official plex forums](https://forums.plex.tv/discussion/105054/release-myanimelist-net-metadata-agent/p1)
