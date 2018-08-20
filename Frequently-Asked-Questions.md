@@ -1,15 +1,15 @@
 **If you can't find a solution here then go to the [thread in the official plex forums](https://forums.plex.tv/discussion/105054/release-myanimelist-net-metadata-agent/)**
 
 ## Questions:
-* The Agent doesn't show up in the Metadata Agent List in the Server Settings!
-* It still doesn't show up!
-* Why do I have not the same number of Anime in my library as I have on my filesystem?
-* Why won't I get metadata even if I have search results?
-* Why would MyAnimeList block the Agent?
-* Some MyAnimeList Episodes have a summary, why is it not added to the metadata of the Episode in Plex?
-* There are wrong images in my library, images that don't belong to the Anime
-* Now I still have the wrong images in my library
-* My Library has no/wrong matches
+* [The Agent doesn't show up in the Metadata Agent List in the Server Settings!](https://github.com/Fribb/MyAnimeList.bundle/wiki/Frequently-Asked-Questions#q-the-agent-doesnt-show-up-in-the-metadata-agent-list-in-the-server-settings)
+* [It still doesn't show up!](https://github.com/Fribb/MyAnimeList.bundle/wiki/Frequently-Asked-Questions#q-it-still-doesnt-show-up)
+* [Why do I have not the same number of Anime in my library as I have on my filesystem?](https://github.com/Fribb/MyAnimeList.bundle/wiki/Frequently-Asked-Questions#q-why-do-i-have-not-the-same-number-of-anime-in-my-library-as-i-have-on-my-filesystem)
+* [Why won't I get metadata even if I have search results?](https://github.com/Fribb/MyAnimeList.bundle/wiki/Frequently-Asked-Questions#q-why-wont-i-get-metadata-even-if-i-have-search-results)
+* [Why would MyAnimeList block the Agent?](https://github.com/Fribb/MyAnimeList.bundle/wiki/Frequently-Asked-Questions#q-why-would-myanimelist-block-the-agent)
+* [Some MyAnimeList Episodes have a summary, why is it not added to the metadata of the Episode in Plex?](https://github.com/Fribb/MyAnimeList.bundle/wiki/Frequently-Asked-Questions#q-some-myanimelist-episodes-have-a-summary-why-is-it-not-added-to-the-metadata-of-the-episode-in-plex)
+* [There are wrong images in my library, images that don't belong to the Anime](https://github.com/Fribb/MyAnimeList.bundle/wiki/Frequently-Asked-Questions#q-there-are-wrong-images-in-my-library-images-that-dont-belong-to-the-anime)
+* [Now I still have the wrong images in my library](https://github.com/Fribb/MyAnimeList.bundle/wiki/Frequently-Asked-Questions#q-now-i-still-have-the-wrong-images-in-my-library)
+* [My Library has no/wrong matches](https://github.com/Fribb/MyAnimeList.bundle/wiki/Frequently-Asked-Questions#q-my-library-has-nowrong-matches)
 
 #### Q: The Agent doesn't show up in the Metadata Agent List in the Server Settings!
 **A:** Restart the Server
