@@ -11,6 +11,8 @@
 * [Now I still have the wrong images in my library](https://github.com/Fribb/MyAnimeList.bundle/wiki/Frequently-Asked-Questions#q-now-i-still-have-the-wrong-images-in-my-library)
 * [My Library has no/wrong matches](https://github.com/Fribb/MyAnimeList.bundle/wiki/Frequently-Asked-Questions#q-my-library-has-nowrong-matches)
 
+***
+
 #### Q: The Agent doesn't show up in the Metadata Agent List in the Server Settings!
 **A:** Restart the Server
 
